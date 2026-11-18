@@ -23,6 +23,10 @@ Outcomes." *The Medical Bulletin of Sisli Etfal Hospital* 2025; 59(4): 461–468
 [doi:10.14744/SEMB.2025.20856](https://doi.org/10.14744/SEMB.2025.20856) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC12906883).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 1 is captioned "Individual Follow-Up Durations of Patients in Both Study Groups". It has
@@ -244,7 +248,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Financial Disclosure). "The authors declared that this study has received no financial support or any funding."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
